@@ -1,0 +1,32 @@
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local databases, candidate data, secrets, and generated files
+jobs.db*
+*.db
+*.sqlite
+*.sqlite3
+resume_profile.json
+job_sources.json
+.env
+.env.*
+!.env.example
+uploads/*
+exports/*
+uvicorn-*.log
+
+# Local snapshots and one-off backups
+main_backup*.py
+*_backup_*.py
+*before_full_workflow*.py
+matching*.bak*
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

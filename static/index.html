@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2b">
+  <title>Shiva Job Hunter</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Shiva Job Hunter home">
+        <span class="brand-mark">SJ</span>
+        <span><strong>Shiva</strong><small>JOB HUNTER</small></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-page="overview"><span class="nav-icon">◫</span>Overview</button>
+        <button class="nav-item" data-page="resume"><span class="nav-icon">▤</span>Resume & analysis</button>
+        <button class="nav-item" data-page="discovery"><span class="nav-icon">⌕</span>Job discovery</button>
+        <button class="nav-item" data-page="applications"><span class="nav-icon">✓</span>Applications</button>
+        <button class="nav-item" data-page="agent"><span class="nav-icon">✳</span>Agent workspace</button>
+        <button class="nav-item" data-page="preferences"><span class="nav-icon">⚙</span>Preferences</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="agent-connection"><span class="status-dot" id="sidebar-ai-dot"></span><div><strong id="sidebar-ai-label">Checking AI</strong><small>AI connection</small></div></div>
+        <div class="sidebar-user"><span class="avatar">GS</span><div><strong id="candidate-name">Candidate</strong><small>Personal workspace</small></div><span class="more">···</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button>
+        <div class="breadcrumbs"><span>Workspace</span><span class="crumb-slash">/</span><strong id="page-title">Overview</strong></div>
+        <div class="topbar-right"><span class="today" id="today-label"></span><span class="api-status"><i class="status-dot online"></i> Agent online</span></div>
+      </header>
+      <div class="page-wrap">
+        <section class="page active" id="page-overview"></section>
+        <section class="page" id="page-resume"></section>
+        <section class="page" id="page-discovery"></section>
+        <section class="page" id="page-applications"></section>
+        <section class="page" id="page-agent"></section>
+        <section class="page" id="page-preferences"></section>
+      </div>
+      <footer class="footer-note"><span>Shiva Job Hunter</span><span>Human review stays in control of every application.</span></footer>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite"></div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>

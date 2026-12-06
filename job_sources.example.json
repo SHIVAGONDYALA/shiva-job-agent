@@ -1,0 +1,28 @@
+{
+  "employer_seeds": [],
+  "discovery": {
+    "greenhouse": { "enabled": false, "boards": [] },
+    "lever": { "enabled": false, "sites": [] },
+    "adzuna": { "enabled": false, "country": "in", "app_id": "", "app_key": "" },
+    "remotive": { "enabled": true, "max_requests_per_day": 4 },
+    "google_search": { "enabled": false, "provider": "", "api_key": "" },
+    "linkedin": { "enabled": false, "access_method": "authorized_access_only" },
+    "naukri": { "enabled": false, "access_method": "authorized_access_only" },
+    "company_career_pages": { "enabled": false, "dynamic_discovery": false }
+  },
+  "search_preferences": {
+    "locations": [],
+    "preferred_salary_lpa": { "minimum": 0, "maximum": 0, "strict": false },
+    "experience_years": { "minimum": 0, "maximum": 5, "strict": false },
+    "batch_size": "ask_each_time",
+    "roles_are_restricted_to_seed_list": false
+  },
+  "application_policy": {
+    "prepare_before_approval": true,
+    "require_batch_approval": true,
+    "submit_only_approved_jobs": true,
+    "verify_submission": true,
+    "never_invent_candidate_information": true,
+    "daily_submission_limit": 35
+  }
+}
